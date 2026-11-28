@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T02:48:48Z",
+  "fetchedAt": "2026-11-28T11:59:56Z",
   "metrics": {
     "genuineAnalyses": 6,
     "shareOpens": 0,
@@ -15,12 +15,12 @@
     "note": "Cumulative Cloudflare-side counters from measurementStartedAt; QA/demo/test events are excluded. Extended funnel counters use their own same-epoch denominator from extendedMeasurementStartedAt."
   },
   "growthReport": {
-    "generatedAt": "2026-11-28T02:48:48.091Z",
+    "generatedAt": "2026-11-28T11:59:56.203Z",
     "measurementStartedAt": "2026-09-11T18:33:07.244Z",
     "extendedMeasurementStartedAt": "2026-09-11T20:34:24.536Z",
     "durable": true,
     "total": {
-      "landings": 453,
+      "landings": 454,
       "cta": 133,
       "pickerOpens": 0,
       "fileSelections": 0,
@@ -49,7 +49,7 @@
       "analysisReady": 0,
       "analysisAutoStarts": 0,
       "analysisErrors": 0,
-      "resultVisible": 109,
+      "resultVisible": 113,
       "installerAlternativeInterest": 0
     },
     "rates": {
@@ -71,7 +71,7 @@
     },
     "sources": [
       {
-        "landings": 254,
+        "landings": 255,
         "cta": 103,
         "pickerOpens": 0,
         "fileSelections": 0,
@@ -100,10 +100,10 @@
         "analysisReady": 0,
         "analysisAutoStarts": 0,
         "analysisErrors": 0,
-        "resultVisible": 93,
+        "resultVisible": 94,
         "installerAlternativeInterest": 0,
         "source": "direct",
-        "landingToCta": 41,
+        "landingToCta": 40,
         "ctaToUpload": 6,
         "landingToGenuine": 2
       },
@@ -507,7 +507,7 @@
         "analysisReady": 0,
         "analysisAutoStarts": 0,
         "analysisErrors": 0,
-        "resultVisible": 3,
+        "resultVisible": 4,
         "installerAlternativeInterest": 0,
         "source": "organic_heat_pump_heat_loss_calculation_",
         "landingToCta": 43,
@@ -618,7 +618,7 @@
         "analysisReady": 0,
         "analysisAutoStarts": 0,
         "analysisErrors": 0,
-        "resultVisible": 0,
+        "resultVisible": 1,
         "installerAlternativeInterest": 0,
         "source": "organic_what_should_a_heat_pump_quote_in",
         "landingToCta": 40,
@@ -813,7 +813,7 @@
     ],
     "technologies": [
       {
-        "landings": 400,
+        "landings": 401,
         "cta": 118,
         "pickerOpens": 0,
         "fileSelections": 0,
@@ -842,7 +842,7 @@
         "analysisReady": 0,
         "analysisAutoStarts": 0,
         "analysisErrors": 0,
-        "resultVisible": 105,
+        "resultVisible": 109,
         "installerAlternativeInterest": 0,
         "technology": "heat_pump"
       },
