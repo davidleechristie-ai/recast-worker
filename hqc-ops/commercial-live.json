@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T00:39:12Z",
+  "fetchedAt": "2026-11-29T08:47:16Z",
   "durable": true,
   "measurementStartedAt": "2026-09-11T18:33:07.244Z",
   "northStar": {
@@ -47,7 +47,7 @@
     "analysisReady": 0,
     "analysisAutoStarts": 0,
     "analysisErrors": 0,
-    "resultVisible": 114,
+    "resultVisible": 115,
     "installerAlternativeInterest": 0
   },
   "sources": [
@@ -81,7 +81,7 @@
       "analysisReady": 0,
       "analysisAutoStarts": 0,
       "analysisErrors": 0,
-      "resultVisible": 95,
+      "resultVisible": 96,
       "installerAlternativeInterest": 0,
       "source": "direct",
       "landingToCta": 40,
