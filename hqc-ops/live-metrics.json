@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T09:14:48Z",
+  "fetchedAt": "2026-12-05T18:12:20Z",
   "metrics": {
     "genuineAnalyses": 6,
     "shareOpens": 0,
@@ -15,12 +15,12 @@
     "note": "Cumulative Cloudflare-side counters from measurementStartedAt; QA/demo/test events are excluded. Extended funnel counters use their own same-epoch denominator from extendedMeasurementStartedAt."
   },
   "growthReport": {
-    "generatedAt": "2026-12-05T09:14:48.262Z",
+    "generatedAt": "2026-12-05T18:12:20.538Z",
     "measurementStartedAt": "2026-09-11T18:33:07.244Z",
     "extendedMeasurementStartedAt": "2026-09-11T20:34:24.536Z",
     "durable": true,
     "total": {
-      "landings": 466,
+      "landings": 468,
       "cta": 136,
       "pickerOpens": 0,
       "fileSelections": 0,
@@ -49,7 +49,7 @@
       "analysisReady": 0,
       "analysisAutoStarts": 0,
       "analysisErrors": 0,
-      "resultVisible": 126,
+      "resultVisible": 128,
       "installerAlternativeInterest": 0
     },
     "rates": {
@@ -71,7 +71,7 @@
     },
     "sources": [
       {
-        "landings": 263,
+        "landings": 264,
         "cta": 103,
         "pickerOpens": 0,
         "fileSelections": 0,
@@ -100,7 +100,7 @@
         "analysisReady": 0,
         "analysisAutoStarts": 0,
         "analysisErrors": 0,
-        "resultVisible": 106,
+        "resultVisible": 107,
         "installerAlternativeInterest": 0,
         "source": "direct",
         "landingToCta": 39,
@@ -211,15 +211,15 @@
         "analysisReady": 0,
         "analysisAutoStarts": 0,
         "analysisErrors": 0,
-        "resultVisible": 0,
+        "resultVisible": 6,
         "installerAlternativeInterest": 0,
-        "source": "organic_price",
+        "source": "organic_compare_static",
         "landingToCta": 0,
         "ctaToUpload": null,
         "landingToGenuine": 0
       },
       {
-        "landings": 11,
+        "landings": 12,
         "cta": 0,
         "pickerOpens": 0,
         "fileSelections": 0,
@@ -248,9 +248,9 @@
         "analysisReady": 0,
         "analysisAutoStarts": 0,
         "analysisErrors": 0,
-        "resultVisible": 5,
+        "resultVisible": 0,
         "installerAlternativeInterest": 0,
-        "source": "organic_compare_static",
+        "source": "organic_price",
         "landingToCta": 0,
         "ctaToUpload": null,
         "landingToGenuine": 0
@@ -813,7 +813,7 @@
     ],
     "technologies": [
       {
-        "landings": 413,
+        "landings": 415,
         "cta": 121,
         "pickerOpens": 0,
         "fileSelections": 0,
@@ -842,7 +842,7 @@
         "analysisReady": 0,
         "analysisAutoStarts": 0,
         "analysisErrors": 0,
-        "resultVisible": 122,
+        "resultVisible": 124,
         "installerAlternativeInterest": 0,
         "technology": "heat_pump"
       },
