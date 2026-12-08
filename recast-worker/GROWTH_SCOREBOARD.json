@@ -7,9 +7,9 @@
     "revenue_definition": "Genuine recurring revenue only: current subscription plus paid succeeded latest invoice charge, excluding fully refunded and inactive/cancelled subscriptions."
   },
   "funnel": {
-    "search_impressions": 987,
+    "search_impressions": 1001,
     "organic_clicks": 3,
-    "organic_ctr": 0.00303951367781155,
+    "organic_ctr": 0.002997002997002997,
     "indexed_target_pages": null,
     "successful_tool_uses": 0,
     "workflow_starts": 0,
@@ -229,15 +229,15 @@
     "search_console": {
       "period_days": 28,
       "clicks": 3,
-      "impressions": 987,
-      "ctr": 0.00303951367781155,
-      "average_position": 42.264437689969604,
+      "impressions": 1001,
+      "ctr": 0.002997002997002997,
+      "average_position": 42.187812187812185,
       "top_pages": [
         {
           "clicks": 2,
-          "impressions": 79,
-          "ctr": 0.02531645569620253,
-          "average_position": 11.683544303797468,
+          "impressions": 82,
+          "ctr": 0.024390243902439025,
+          "average_position": 11.548780487804878,
           "page": "https://tryrecast.app/"
         },
         {
@@ -319,9 +319,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 47,
+          "impressions": 48,
           "ctr": 0,
-          "average_position": 53.87234042553192,
+          "average_position": 53.854166666666664,
           "page": "https://tryrecast.app/blog/flatten-nested-json.html"
         },
         {
@@ -410,9 +410,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 20,
+          "impressions": 22,
           "ctr": 0,
-          "average_position": 27.15,
+          "average_position": 26.09090909090909,
           "page": "https://tryrecast.app/how-to/"
         },
         {
@@ -466,9 +466,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 33,
+          "impressions": 36,
           "ctr": 0,
-          "average_position": 5.333333333333333,
+          "average_position": 5.277777777777778,
           "page": "https://tryrecast.app/how-to/transform.html"
         },
         {
@@ -536,9 +536,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 70,
+          "impressions": 73,
           "ctr": 0,
-          "average_position": 57.785714285714285,
+          "average_position": 58.73972602739726,
           "page": "https://tryrecast.app/tools/json-diff.html"
         },
         {
@@ -790,9 +790,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 10,
           "ctr": 0,
-          "average_position": 77.625,
+          "average_position": 77.1,
           "query": "json diff"
         },
         {
@@ -958,9 +958,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 10,
+          "impressions": 11,
           "ctr": 0,
-          "average_position": 66.6,
+          "average_position": 67.72727272727273,
           "query": "json validate"
         },
         {
@@ -1077,9 +1077,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 18,
+          "impressions": 21,
           "ctr": 0,
-          "average_position": 8.444444444444445,
+          "average_position": 8.380952380952381,
           "query": "recast"
         },
         {
@@ -1121,6 +1121,13 @@
           "clicks": 0,
           "impressions": 1,
           "ctr": 0,
+          "average_position": 71,
+          "query": "validate json"
+        },
+        {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
           "average_position": 14,
           "query": "we're migrating 20 separate typescript and react repos into a monorepo. what tools make this migration least disruptive to developer workflows and have good automated import tooling?"
         },
@@ -1150,9 +1157,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 18,
+          "impressions": 21,
           "ctr": 0,
-          "average_position": 8.444444444444445,
+          "average_position": 8.380952380952381,
           "page": "https://tryrecast.app/",
           "query": "recast"
         },
@@ -1542,9 +1549,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 10,
           "ctr": 0,
-          "average_position": 77.625,
+          "average_position": 77.1,
           "page": "https://tryrecast.app/tools/json-diff.html",
           "query": "json diff"
         },
@@ -1774,9 +1781,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 10,
+          "impressions": 11,
           "ctr": 0,
-          "average_position": 66.6,
+          "average_position": 67.72727272727273,
           "page": "https://tryrecast.app/tools/json-validator.html",
           "query": "json validate"
         },
@@ -1795,6 +1802,14 @@
           "average_position": 91,
           "page": "https://tryrecast.app/tools/json-validator.html",
           "query": "json verification"
+        },
+        {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "average_position": 71,
+          "page": "https://tryrecast.app/tools/json-validator.html",
+          "query": "validate json"
         },
         {
           "clicks": 0,
