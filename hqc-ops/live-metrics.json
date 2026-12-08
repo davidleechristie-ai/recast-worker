@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T19:28:10Z",
+  "fetchedAt": "2026-12-08T20:28:04Z",
   "metrics": {
     "genuineAnalyses": 6,
     "shareOpens": 0,
@@ -15,12 +15,12 @@
     "note": "Cumulative Cloudflare-side counters from measurementStartedAt; QA/demo/test events are excluded. Extended funnel counters use their own same-epoch denominator from extendedMeasurementStartedAt."
   },
   "growthReport": {
-    "generatedAt": "2026-12-08T19:28:10.861Z",
+    "generatedAt": "2026-12-08T20:28:04.198Z",
     "measurementStartedAt": "2026-09-11T18:33:07.244Z",
     "extendedMeasurementStartedAt": "2026-09-11T20:34:24.536Z",
     "durable": true,
     "total": {
-      "landings": 478,
+      "landings": 479,
       "cta": 140,
       "pickerOpens": 0,
       "fileSelections": 0,
@@ -367,7 +367,7 @@
         "landingToGenuine": 0
       },
       {
-        "landings": 9,
+        "landings": 10,
         "cta": 0,
         "pickerOpens": 0,
         "fileSelections": 0,
@@ -813,7 +813,7 @@
     ],
     "technologies": [
       {
-        "landings": 425,
+        "landings": 426,
         "cta": 125,
         "pickerOpens": 0,
         "fileSelections": 0,
