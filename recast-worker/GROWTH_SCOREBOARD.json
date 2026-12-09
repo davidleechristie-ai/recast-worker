@@ -3,13 +3,13 @@
     "north_star": "monthly_recurring_revenue_gbp",
     "target": 1000,
     "current": 0,
-    "evidence_date": "2026-12-08",
+    "evidence_date": "2026-12-09",
     "revenue_definition": "Genuine recurring revenue only: current subscription plus paid succeeded latest invoice charge, excluding fully refunded and inactive/cancelled subscriptions."
   },
   "funnel": {
-    "search_impressions": 1001,
+    "search_impressions": 989,
     "organic_clicks": 3,
-    "organic_ctr": 0.002997002997002997,
+    "organic_ctr": 0.003033367037411527,
     "indexed_target_pages": null,
     "successful_tool_uses": 0,
     "workflow_starts": 0,
@@ -19,7 +19,7 @@
     "pro_customers": 0,
     "api_automation_customers": 0,
     "tool_run_attempts": 0,
-    "commercial_intent_events": 8
+    "commercial_intent_events": 9
   },
   "diagnosis": {
     "current_bottleneck": "search_visibility",
@@ -199,7 +199,7 @@
     "Workflow completion rate awaits a workflow_start denominator.",
     "Activation/deeper-product/commercial-intent user rates await post-instrumentation activated organic users."
   ],
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "measurement_rules": {
     "unknown_values": "Keep unavailable measurements as null; never estimate them as facts.",
     "follow_up_windows_days": [
@@ -229,15 +229,15 @@
     "search_console": {
       "period_days": 28,
       "clicks": 3,
-      "impressions": 1001,
-      "ctr": 0.002997002997002997,
-      "average_position": 42.187812187812185,
+      "impressions": 989,
+      "ctr": 0.003033367037411527,
+      "average_position": 42.19211324570273,
       "top_pages": [
         {
           "clicks": 2,
-          "impressions": 82,
-          "ctr": 0.024390243902439025,
-          "average_position": 11.548780487804878,
+          "impressions": 79,
+          "ctr": 0.02531645569620253,
+          "average_position": 11.784810126582279,
           "page": "https://tryrecast.app/"
         },
         {
@@ -249,9 +249,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 12,
+          "impressions": 11,
           "ctr": 0,
-          "average_position": 18.75,
+          "average_position": 19.727272727272727,
           "page": "https://tryrecast.app/api/"
         },
         {
@@ -347,9 +347,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 6,
+          "impressions": 3,
           "ctr": 0,
-          "average_position": 53.166666666666664,
+          "average_position": 61.666666666666664,
           "page": "https://tryrecast.app/blog/my-json-wont-parse.html"
         },
         {
@@ -389,9 +389,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 6,
+          "impressions": 5,
           "ctr": 0,
-          "average_position": 23.5,
+          "average_position": 22.2,
           "page": "https://tryrecast.app/contact.html"
         },
         {
@@ -536,9 +536,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 73,
+          "impressions": 69,
           "ctr": 0,
-          "average_position": 58.73972602739726,
+          "average_position": 57.594202898550726,
           "page": "https://tryrecast.app/tools/json-diff.html"
         },
         {
@@ -790,9 +790,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 10,
+          "impressions": 7,
           "ctr": 0,
-          "average_position": 77.1,
+          "average_position": 72.85714285714286,
           "query": "json diff"
         },
         {
@@ -1042,9 +1042,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 2,
           "ctr": 0,
-          "average_position": 51.333333333333336,
+          "average_position": 50.5,
           "query": "online compare json"
         },
         {
@@ -1128,13 +1128,6 @@
           "clicks": 0,
           "impressions": 1,
           "ctr": 0,
-          "average_position": 14,
-          "query": "we're migrating 20 separate typescript and react repos into a monorepo. what tools make this migration least disruptive to developer workflows and have good automated import tooling?"
-        },
-        {
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
           "average_position": 68,
           "query": "webhook scraping api"
         },
@@ -1170,14 +1163,6 @@
           "average_position": 15.333333333333334,
           "page": "https://tryrecast.app/",
           "query": "recast app"
-        },
-        {
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "average_position": 14,
-          "page": "https://tryrecast.app/",
-          "query": "we're migrating 20 separate typescript and react repos into a monorepo. what tools make this migration least disruptive to developer workflows and have good automated import tooling?"
         },
         {
           "clicks": 0,
@@ -1549,9 +1534,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 10,
+          "impressions": 7,
           "ctr": 0,
-          "average_position": 77.1,
+          "average_position": 72.85714285714286,
           "page": "https://tryrecast.app/tools/json-diff.html",
           "query": "json diff"
         },
@@ -1605,9 +1590,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 2,
           "ctr": 0,
-          "average_position": 51.333333333333336,
+          "average_position": 50.5,
           "page": "https://tryrecast.app/tools/json-diff.html",
           "query": "online compare json"
         },
@@ -1828,7 +1813,7 @@
           "query": "jsonpath tester"
         }
       ],
-      "evidence_date": "2026-12-08"
+      "evidence_date": "2026-12-09"
     },
     "ga4": {
       "period_days": 28,
@@ -1837,10 +1822,10 @@
       "organic_new_users": 1,
       "organic_returning_users": 0,
       "event_counts": {
-        "commercial_intent": 8
+        "commercial_intent": 9
       },
       "event_active_users": {
-        "commercial_intent": 8
+        "commercial_intent": 9
       },
       "organic_event_counts": {},
       "organic_event_active_users": {},
@@ -1849,7 +1834,7 @@
       "workflow_starts": 0,
       "workflow_completions": 0,
       "upgrade_clicks": 0,
-      "commercial_intent_events": 8,
+      "commercial_intent_events": 9,
       "rates": {
         "successful_task_rate": null,
         "workflow_completion_rate": null,
@@ -1866,7 +1851,7 @@
         "commercial_intent_rate": "organic users with commercial_intent / organic users with successful_tool_use",
         "returning_user_rate": "organic returning active users / organic active users"
       },
-      "evidence_date": "2026-12-08"
+      "evidence_date": "2026-12-09"
     },
     "stripe": {
       "active_subscription_customers": 0,
@@ -1874,7 +1859,7 @@
       "plan_counts": {},
       "excluded_non_genuine_subscriptions": 9,
       "measurement_rule": "Counts only active/trialing subscriptions backed by a paid, succeeded latest invoice charge that has not been fully refunded.",
-      "evidence_date": "2026-12-08"
+      "evidence_date": "2026-12-09"
     }
   },
   "refresh_warnings": [],
