@@ -3,13 +3,13 @@
     "north_star": "monthly_recurring_revenue_gbp",
     "target": 1000,
     "current": 0,
-    "evidence_date": "2026-12-10",
+    "evidence_date": "2026-12-11",
     "revenue_definition": "Genuine recurring revenue only: current subscription plus paid succeeded latest invoice charge, excluding fully refunded and inactive/cancelled subscriptions."
   },
   "funnel": {
-    "search_impressions": 1011,
-    "organic_clicks": 3,
-    "organic_ctr": 0.002967359050445104,
+    "search_impressions": 1007,
+    "organic_clicks": 2,
+    "organic_ctr": 0.0019860973187686196,
     "indexed_target_pages": null,
     "successful_tool_uses": 0,
     "workflow_starts": 0,
@@ -199,7 +199,7 @@
     "Workflow completion rate awaits a workflow_start denominator.",
     "Activation/deeper-product/commercial-intent user rates await post-instrumentation activated organic users."
   ],
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "measurement_rules": {
     "unknown_values": "Keep unavailable measurements as null; never estimate them as facts.",
     "follow_up_windows_days": [
@@ -228,16 +228,16 @@
   "sources": {
     "search_console": {
       "period_days": 28,
-      "clicks": 3,
-      "impressions": 1011,
-      "ctr": 0.002967359050445104,
-      "average_position": 41.49357072205737,
+      "clicks": 2,
+      "impressions": 1007,
+      "ctr": 0.0019860973187686196,
+      "average_position": 41.57994041708044,
       "top_pages": [
         {
-          "clicks": 2,
-          "impressions": 82,
-          "ctr": 0.024390243902439025,
-          "average_position": 11.963414634146341,
+          "clicks": 1,
+          "impressions": 79,
+          "ctr": 0.012658227848101266,
+          "average_position": 12.253164556962025,
           "page": "https://tryrecast.app/"
         },
         {
@@ -536,9 +536,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 64,
+          "impressions": 63,
           "ctr": 0,
-          "average_position": 58.0625,
+          "average_position": 57.93650793650794,
           "page": "https://tryrecast.app/tools/json-diff.html"
         },
         {
@@ -1828,7 +1828,7 @@
           "query": "jsonpath tester"
         }
       ],
-      "evidence_date": "2026-12-10"
+      "evidence_date": "2026-12-11"
     },
     "ga4": {
       "period_days": 28,
@@ -1866,7 +1866,7 @@
         "commercial_intent_rate": "organic users with commercial_intent / organic users with successful_tool_use",
         "returning_user_rate": "organic returning active users / organic active users"
       },
-      "evidence_date": "2026-12-10"
+      "evidence_date": "2026-12-11"
     },
     "stripe": {
       "active_subscription_customers": 0,
@@ -1874,7 +1874,7 @@
       "plan_counts": {},
       "excluded_non_genuine_subscriptions": 9,
       "measurement_rule": "Counts only active/trialing subscriptions backed by a paid, succeeded latest invoice charge that has not been fully refunded.",
-      "evidence_date": "2026-12-10"
+      "evidence_date": "2026-12-11"
     }
   },
   "refresh_warnings": [],
