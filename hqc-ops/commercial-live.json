@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T17:22:27Z",
+  "fetchedAt": "2026-12-11T18:26:52Z",
   "durable": true,
   "measurementStartedAt": "2026-09-11T18:33:07.244Z",
   "northStar": {
@@ -19,7 +19,7 @@
   },
   "total": {
     "landings": 487,
-    "cta": 140,
+    "cta": 141,
     "pickerOpens": 0,
     "fileSelections": 0,
     "manualOpens": 1,
@@ -38,7 +38,7 @@
     "recipientStarts": 0,
     "outboundClicks": 0,
     "checkouts": 0,
-    "singleStarts": 19,
+    "singleStarts": 20,
     "comparisonStarts": 11,
     "resultViews": 4,
     "commercialNextStepViews": 0,
