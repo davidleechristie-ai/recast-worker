@@ -3,13 +3,13 @@
     "north_star": "monthly_recurring_revenue_gbp",
     "target": 1000,
     "current": 0,
-    "evidence_date": "2026-12-11",
+    "evidence_date": "2026-12-12",
     "revenue_definition": "Genuine recurring revenue only: current subscription plus paid succeeded latest invoice charge, excluding fully refunded and inactive/cancelled subscriptions."
   },
   "funnel": {
-    "search_impressions": 1035,
+    "search_impressions": 1026,
     "organic_clicks": 3,
-    "organic_ctr": 0.002898550724637681,
+    "organic_ctr": 0.0029239766081871343,
     "indexed_target_pages": null,
     "successful_tool_uses": 0,
     "workflow_starts": 0,
@@ -19,7 +19,7 @@
     "pro_customers": 0,
     "api_automation_customers": 0,
     "tool_run_attempts": 0,
-    "commercial_intent_events": 6
+    "commercial_intent_events": 8
   },
   "diagnosis": {
     "current_bottleneck": "search_visibility",
@@ -199,7 +199,7 @@
     "Workflow completion rate awaits a workflow_start denominator.",
     "Activation/deeper-product/commercial-intent user rates await post-instrumentation activated organic users."
   ],
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "measurement_rules": {
     "unknown_values": "Keep unavailable measurements as null; never estimate them as facts.",
     "follow_up_windows_days": [
@@ -229,22 +229,22 @@
     "search_console": {
       "period_days": 28,
       "clicks": 3,
-      "impressions": 1035,
-      "ctr": 0.002898550724637681,
-      "average_position": 41.22898550724638,
+      "impressions": 1026,
+      "ctr": 0.0029239766081871343,
+      "average_position": 41.32163742690059,
       "top_pages": [
         {
           "clicks": 1,
-          "impressions": 87,
-          "ctr": 0.011494252873563218,
-          "average_position": 12.505747126436782,
+          "impressions": 85,
+          "ctr": 0.011764705882352941,
+          "average_position": 12.658823529411764,
           "page": "https://tryrecast.app/"
         },
         {
           "clicks": 1,
-          "impressions": 29,
-          "ctr": 0.034482758620689655,
-          "average_position": 12.689655172413794,
+          "impressions": 28,
+          "ctr": 0.03571428571428571,
+          "average_position": 12.785714285714286,
           "page": "https://tryrecast.app/demo/"
         },
         {
@@ -543,9 +543,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 63,
+          "impressions": 59,
           "ctr": 0,
-          "average_position": 57.93650793650794,
+          "average_position": 58.25423728813559,
           "page": "https://tryrecast.app/tools/json-diff.html"
         },
         {
@@ -564,9 +564,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 52,
+          "impressions": 51,
           "ctr": 0,
-          "average_position": 66.46153846153847,
+          "average_position": 67.29411764705883,
           "page": "https://tryrecast.app/tools/json-to-csv.html"
         },
         {
@@ -622,9 +622,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 7,
+          "impressions": 6,
           "ctr": 0,
-          "average_position": 48.57142857142857,
+          "average_position": 55.166666666666664,
           "query": "compare json objects online"
         },
         {
@@ -755,9 +755,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 1,
           "ctr": 0,
-          "average_position": 72,
+          "average_position": 84,
           "query": "json compare online"
         },
         {
@@ -958,9 +958,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 13,
+          "impressions": 12,
           "ctr": 0,
-          "average_position": 67.23076923076923,
+          "average_position": 71.41666666666667,
           "query": "json validate"
         },
         {
@@ -1000,9 +1000,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 1,
           "ctr": 0,
-          "average_position": 57.666666666666664,
+          "average_position": 29,
           "query": "jsondiff"
         },
         {
@@ -1468,9 +1468,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 7,
+          "impressions": 6,
           "ctr": 0,
-          "average_position": 48.57142857142857,
+          "average_position": 55.166666666666664,
           "page": "https://tryrecast.app/tools/json-diff.html",
           "query": "compare json objects online"
         },
@@ -1524,9 +1524,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 1,
           "ctr": 0,
-          "average_position": 72,
+          "average_position": 84,
           "page": "https://tryrecast.app/tools/json-diff.html",
           "query": "json compare online"
         },
@@ -1596,9 +1596,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 1,
           "ctr": 0,
-          "average_position": 57.666666666666664,
+          "average_position": 29,
           "page": "https://tryrecast.app/tools/json-diff.html",
           "query": "jsondiff"
         },
@@ -1780,9 +1780,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 13,
+          "impressions": 12,
           "ctr": 0,
-          "average_position": 67.23076923076923,
+          "average_position": 71.41666666666667,
           "page": "https://tryrecast.app/tools/json-validator.html",
           "query": "json validate"
         },
@@ -1843,7 +1843,7 @@
           "query": "jsonpath tester"
         }
       ],
-      "evidence_date": "2026-12-11"
+      "evidence_date": "2026-12-12"
     },
     "ga4": {
       "period_days": 28,
@@ -1852,10 +1852,10 @@
       "organic_new_users": 1,
       "organic_returning_users": 0,
       "event_counts": {
-        "commercial_intent": 6
+        "commercial_intent": 8
       },
       "event_active_users": {
-        "commercial_intent": 6
+        "commercial_intent": 8
       },
       "organic_event_counts": {},
       "organic_event_active_users": {},
@@ -1864,7 +1864,7 @@
       "workflow_starts": 0,
       "workflow_completions": 0,
       "upgrade_clicks": 0,
-      "commercial_intent_events": 6,
+      "commercial_intent_events": 8,
       "rates": {
         "successful_task_rate": null,
         "workflow_completion_rate": null,
@@ -1881,7 +1881,7 @@
         "commercial_intent_rate": "organic users with commercial_intent / organic users with successful_tool_use",
         "returning_user_rate": "organic returning active users / organic active users"
       },
-      "evidence_date": "2026-12-11"
+      "evidence_date": "2026-12-12"
     },
     "stripe": {
       "active_subscription_customers": 0,
@@ -1889,7 +1889,7 @@
       "plan_counts": {},
       "excluded_non_genuine_subscriptions": 9,
       "measurement_rule": "Counts only active/trialing subscriptions backed by a paid, succeeded latest invoice charge that has not been fully refunded.",
-      "evidence_date": "2026-12-11"
+      "evidence_date": "2026-12-12"
     }
   },
   "refresh_warnings": [],
