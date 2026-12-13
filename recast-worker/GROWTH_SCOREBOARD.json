@@ -7,9 +7,9 @@
     "revenue_definition": "Genuine recurring revenue only: current subscription plus paid succeeded latest invoice charge, excluding fully refunded and inactive/cancelled subscriptions."
   },
   "funnel": {
-    "search_impressions": 1042,
+    "search_impressions": 1068,
     "organic_clicks": 3,
-    "organic_ctr": 0.0028790786948176585,
+    "organic_ctr": 0.0028089887640449437,
     "indexed_target_pages": null,
     "successful_tool_uses": 0,
     "workflow_starts": 0,
@@ -229,29 +229,29 @@
     "search_console": {
       "period_days": 28,
       "clicks": 3,
-      "impressions": 1042,
-      "ctr": 0.0028790786948176585,
-      "average_position": 40.93186180422265,
+      "impressions": 1068,
+      "ctr": 0.0028089887640449437,
+      "average_position": 40.655430711610485,
       "top_pages": [
         {
           "clicks": 1,
-          "impressions": 89,
-          "ctr": 0.011235955056179775,
-          "average_position": 13.426966292134832,
+          "impressions": 94,
+          "ctr": 0.010638297872340425,
+          "average_position": 13.446808510638299,
           "page": "https://tryrecast.app/"
         },
         {
           "clicks": 1,
-          "impressions": 30,
-          "ctr": 0.03333333333333333,
-          "average_position": 12.3,
+          "impressions": 31,
+          "ctr": 0.03225806451612903,
+          "average_position": 12.096774193548388,
           "page": "https://tryrecast.app/demo/"
         },
         {
           "clicks": 1,
-          "impressions": 3,
-          "ctr": 0.3333333333333333,
-          "average_position": 8.666666666666668,
+          "impressions": 4,
+          "ctr": 0.25,
+          "average_position": 11.5,
           "page": "https://tryrecast.app/tools/convert-postman-response-to-csv.html"
         },
         {
@@ -277,9 +277,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 23,
+          "impressions": 24,
           "ctr": 0,
-          "average_position": 32.78260869565217,
+          "average_position": 33.5,
           "page": "https://tryrecast.app/automation/api-response-to-csv.html"
         },
         {
@@ -312,9 +312,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 7,
+          "impressions": 8,
           "ctr": 0,
-          "average_position": 31.714285714285715,
+          "average_position": 28.25,
           "page": "https://tryrecast.app/blog/"
         },
         {
@@ -403,6 +403,13 @@
         },
         {
           "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "average_position": 60,
+          "page": "https://tryrecast.app/demo/automation.html"
+        },
+        {
+          "clicks": 0,
           "impressions": 2,
           "ctr": 0,
           "average_position": 1,
@@ -417,9 +424,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 31,
+          "impressions": 36,
           "ctr": 0,
-          "average_position": 21.580645161290324,
+          "average_position": 24.25,
           "page": "https://tryrecast.app/how-to/"
         },
         {
@@ -459,9 +466,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 12,
+          "impressions": 14,
           "ctr": 0,
-          "average_position": 16.25,
+          "average_position": 20.928571428571427,
           "page": "https://tryrecast.app/how-to/examples.html"
         },
         {
@@ -473,9 +480,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 40,
+          "impressions": 42,
           "ctr": 0,
-          "average_position": 7.1,
+          "average_position": 7.023809523809524,
           "page": "https://tryrecast.app/how-to/transform.html"
         },
         {
@@ -487,9 +494,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 3,
           "ctr": 0,
-          "average_position": 9.5,
+          "average_position": 7.666666666666667,
           "page": "https://tryrecast.app/seo/recast-api-ci-cd.html"
         },
         {
@@ -557,9 +564,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 57,
+          "impressions": 58,
           "ctr": 0,
-          "average_position": 57.29824561403509,
+          "average_position": 57.62068965517241,
           "page": "https://tryrecast.app/tools/json-diff.html"
         },
         {
@@ -575,13 +582,6 @@
           "ctr": 0,
           "average_position": 61.9375,
           "page": "https://tryrecast.app/tools/json-to-csharp.html"
-        },
-        {
-          "clicks": 0,
-          "impressions": 48,
-          "ctr": 0,
-          "average_position": 68.54166666666667,
-          "page": "https://tryrecast.app/tools/json-to-csv.html"
         }
       ],
       "top_queries": [
@@ -699,9 +699,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
-          "average_position": 72,
+          "average_position": 74,
           "query": "diff json"
         },
         {
@@ -965,9 +965,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 12,
+          "impressions": 13,
           "ctr": 0,
-          "average_position": 87.75,
+          "average_position": 87.61538461538461,
           "query": "json validated"
         },
         {
@@ -1077,9 +1077,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 27,
+          "impressions": 28,
           "ctr": 0,
-          "average_position": 9.148148148148149,
+          "average_position": 9.107142857142858,
           "query": "recast"
         },
         {
@@ -1119,9 +1119,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 3,
           "ctr": 0,
-          "average_position": 73.5,
+          "average_position": 75.66666666666667,
           "query": "validate json"
         },
         {
@@ -1151,6 +1151,13 @@
           "ctr": 0,
           "average_position": 93,
           "query": "what is jsonpath"
+        },
+        {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "average_position": 1,
+          "query": "which measurement providers can connect retail media, ctv, and social outcomes?"
         }
       ],
       "top_page_queries": [
@@ -1172,9 +1179,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 27,
+          "impressions": 28,
           "ctr": 0,
-          "average_position": 9.148148148148149,
+          "average_position": 9.107142857142858,
           "page": "https://tryrecast.app/",
           "query": "recast"
         },
@@ -1358,6 +1365,14 @@
           "clicks": 0,
           "impressions": 1,
           "ctr": 0,
+          "average_position": 1,
+          "page": "https://tryrecast.app/how-to/",
+          "query": "which measurement providers can connect retail media, ctv, and social outcomes?"
+        },
+        {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
           "average_position": 41,
           "page": "https://tryrecast.app/how-to/api-workbench.html",
           "query": "recast api"
@@ -1500,9 +1515,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
-          "average_position": 72,
+          "average_position": 74,
           "page": "https://tryrecast.app/tools/json-diff.html",
           "query": "diff json"
         },
@@ -1780,9 +1795,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 12,
+          "impressions": 13,
           "ctr": 0,
-          "average_position": 87.75,
+          "average_position": 87.61538461538461,
           "page": "https://tryrecast.app/tools/json-validator.html",
           "query": "json validated"
         },
@@ -1804,9 +1819,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 3,
           "ctr": 0,
-          "average_position": 73.5,
+          "average_position": 75.66666666666667,
           "page": "https://tryrecast.app/tools/json-validator.html",
           "query": "validate json"
         },
