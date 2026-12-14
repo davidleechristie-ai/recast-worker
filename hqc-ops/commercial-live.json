@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T05:26:14Z",
+  "fetchedAt": "2026-12-14T06:45:55Z",
   "durable": true,
   "measurementStartedAt": "2026-09-11T18:33:07.244Z",
   "northStar": {
@@ -18,7 +18,7 @@
     "note": "Cumulative Cloudflare-side validation counters. QA/demo/test traffic is excluded; payment intent is not treated as revenue."
   },
   "total": {
-    "landings": 493,
+    "landings": 494,
     "cta": 141,
     "pickerOpens": 0,
     "fileSelections": 0,
@@ -52,7 +52,7 @@
   },
   "sources": [
     {
-      "landings": 276,
+      "landings": 277,
       "cta": 103,
       "pickerOpens": 0,
       "fileSelections": 0,
