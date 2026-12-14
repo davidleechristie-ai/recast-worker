@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-14T14:27:31.967445Z",
+  "fetchedAt": "2026-12-14T15:25:07.713102Z",
   "growthReport": {
     "durable": true,
     "extendedMeasurementStartedAt": "2026-09-11T20:34:24.536Z",
-    "generatedAt": "2026-12-14T14:27:31.933Z",
+    "generatedAt": "2026-12-14T15:25:07.677Z",
     "loop": [
       "Acquire qualified homeowners",
       "Measure source funnels",
@@ -63,7 +63,7 @@
         "pickerOpens": 0,
         "recipientStarts": 0,
         "resultViews": 4,
-        "resultVisible": 121,
+        "resultVisible": 122,
         "shareIntent": 2,
         "shareOpens": 0,
         "singleStarts": 12,
@@ -802,7 +802,7 @@
         "pickerOpens": 0,
         "recipientStarts": 0,
         "resultViews": 0,
-        "resultVisible": 138,
+        "resultVisible": 139,
         "shareIntent": 0,
         "shareOpens": 0,
         "singleStarts": 5,
@@ -905,7 +905,7 @@
       "pickerOpens": 0,
       "recipientStarts": 0,
       "resultViews": 4,
-      "resultVisible": 142,
+      "resultVisible": 143,
       "shareIntent": 2,
       "shareOpens": 0,
       "singleStarts": 20,
