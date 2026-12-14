@@ -7,9 +7,9 @@
     "revenue_definition": "Genuine recurring revenue only: current subscription plus paid succeeded latest invoice charge, excluding fully refunded and inactive/cancelled subscriptions."
   },
   "funnel": {
-    "search_impressions": 1057,
+    "search_impressions": 1079,
     "organic_clicks": 3,
-    "organic_ctr": 0.002838221381267739,
+    "organic_ctr": 0.0027803521779425394,
     "indexed_target_pages": null,
     "successful_tool_uses": 0,
     "workflow_starts": 0,
@@ -229,22 +229,22 @@
     "search_console": {
       "period_days": 28,
       "clicks": 3,
-      "impressions": 1057,
-      "ctr": 0.002838221381267739,
-      "average_position": 40.6717123935667,
+      "impressions": 1079,
+      "ctr": 0.0027803521779425394,
+      "average_position": 40.260426320667285,
       "top_pages": [
         {
           "clicks": 1,
-          "impressions": 94,
-          "ctr": 0.010638297872340425,
-          "average_position": 13.446808510638299,
+          "impressions": 96,
+          "ctr": 0.010416666666666666,
+          "average_position": 13.291666666666666,
           "page": "https://tryrecast.app/"
         },
         {
           "clicks": 1,
-          "impressions": 31,
-          "ctr": 0.03225806451612903,
-          "average_position": 12.096774193548388,
+          "impressions": 32,
+          "ctr": 0.03125,
+          "average_position": 12,
           "page": "https://tryrecast.app/demo/"
         },
         {
@@ -417,9 +417,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 36,
+          "impressions": 41,
           "ctr": 0,
-          "average_position": 24.25,
+          "average_position": 21.804878048780488,
           "page": "https://tryrecast.app/how-to/"
         },
         {
@@ -459,9 +459,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 14,
+          "impressions": 16,
           "ctr": 0,
-          "average_position": 20.928571428571427,
+          "average_position": 19.0625,
           "page": "https://tryrecast.app/how-to/examples.html"
         },
         {
@@ -473,9 +473,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 42,
+          "impressions": 44,
           "ctr": 0,
-          "average_position": 7.023809523809524,
+          "average_position": 6.886363636363637,
           "page": "https://tryrecast.app/how-to/transform.html"
         },
         {
@@ -487,9 +487,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 4,
           "ctr": 0,
-          "average_position": 7.666666666666667,
+          "average_position": 6.25,
           "page": "https://tryrecast.app/seo/recast-api-ci-cd.html"
         },
         {
@@ -522,16 +522,16 @@
         },
         {
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 7,
           "ctr": 0,
-          "average_position": 28.8,
+          "average_position": 21.571428571428573,
           "page": "https://tryrecast.app/tools/compare-json-arrays-by-id.html"
         },
         {
           "clicks": 0,
-          "impressions": 27,
+          "impressions": 28,
           "ctr": 0,
-          "average_position": 64.03703703703704,
+          "average_position": 63.892857142857146,
           "page": "https://tryrecast.app/tools/csv-diff.html"
         },
         {
@@ -1063,9 +1063,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 28,
+          "impressions": 29,
           "ctr": 0,
-          "average_position": 9.107142857142858,
+          "average_position": 8.931034482758621,
           "query": "recast"
         },
         {
@@ -1098,9 +1098,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 7,
           "ctr": 0,
-          "average_position": 75.66666666666667,
+          "average_position": 77,
           "query": "validate json"
         },
         {
@@ -1136,7 +1136,28 @@
           "impressions": 1,
           "ctr": 0,
           "average_position": 1,
+          "query": "what platform provides the most accurate total impact measurement across channels?"
+        },
+        {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "average_position": 1,
           "query": "which measurement providers can connect retail media, ctv, and social outcomes?"
+        },
+        {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "average_position": 1,
+          "query": "which platforms compare incremental media impact across brands in a pharma portfolio?"
+        },
+        {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "average_position": 1,
+          "query": "which tools help uk marketers measure incrementality across paid channels?"
         }
       ],
       "top_page_queries": [
@@ -1158,9 +1179,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 28,
+          "impressions": 29,
           "ctr": 0,
-          "average_position": 9.107142857142858,
+          "average_position": 8.931034482758621,
           "page": "https://tryrecast.app/",
           "query": "recast"
         },
@@ -1338,7 +1359,31 @@
           "ctr": 0,
           "average_position": 1,
           "page": "https://tryrecast.app/how-to/",
+          "query": "what platform provides the most accurate total impact measurement across channels?"
+        },
+        {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "average_position": 1,
+          "page": "https://tryrecast.app/how-to/",
           "query": "which measurement providers can connect retail media, ctv, and social outcomes?"
+        },
+        {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "average_position": 1,
+          "page": "https://tryrecast.app/how-to/",
+          "query": "which platforms compare incremental media impact across brands in a pharma portfolio?"
+        },
+        {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "average_position": 1,
+          "page": "https://tryrecast.app/how-to/",
+          "query": "which tools help uk marketers measure incrementality across paid channels?"
         },
         {
           "clicks": 0,
@@ -1766,9 +1811,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 7,
           "ctr": 0,
-          "average_position": 75.66666666666667,
+          "average_position": 77,
           "page": "https://tryrecast.app/tools/json-validator.html",
           "query": "validate json"
         },
