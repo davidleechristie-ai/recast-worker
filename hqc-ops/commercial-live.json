@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T12:24:11Z",
+  "fetchedAt": "2026-12-22T13:20:55Z",
   "durable": true,
   "measurementStartedAt": "2026-09-11T18:33:07.244Z",
   "northStar": {
@@ -18,7 +18,7 @@
     "note": "Cumulative Cloudflare-side validation counters. QA/demo/test traffic is excluded; payment intent is not treated as revenue."
   },
   "total": {
-    "landings": 512,
+    "landings": 513,
     "cta": 141,
     "pickerOpens": 0,
     "fileSelections": 0,
@@ -422,7 +422,7 @@
       "landingToGenuine": 0
     },
     {
-      "landings": 8,
+      "landings": 9,
       "cta": 0,
       "pickerOpens": 0,
       "fileSelections": 0,
@@ -453,7 +453,7 @@
       "analysisErrors": 0,
       "resultVisible": 0,
       "installerAlternativeInterest": 0,
-      "source": "organic_checklist",
+      "source": "organic_sizing",
       "landingToCta": 0,
       "ctaToUpload": null,
       "landingToGenuine": 0
@@ -490,7 +490,7 @@
       "analysisErrors": 0,
       "resultVisible": 0,
       "installerAlternativeInterest": 0,
-      "source": "organic_sizing",
+      "source": "organic_checklist",
       "landingToCta": 0,
       "ctaToUpload": null,
       "landingToGenuine": 0
