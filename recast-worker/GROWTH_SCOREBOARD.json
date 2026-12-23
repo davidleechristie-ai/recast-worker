@@ -7,9 +7,9 @@
     "revenue_definition": "Genuine recurring revenue only: current subscription plus paid succeeded latest invoice charge, excluding fully refunded and inactive/cancelled subscriptions."
   },
   "funnel": {
-    "search_impressions": 1021,
+    "search_impressions": 1035,
     "organic_clicks": 4,
-    "organic_ctr": 0.0039177277179236044,
+    "organic_ctr": 0.003864734299516908,
     "indexed_target_pages": null,
     "successful_tool_uses": 0,
     "workflow_starts": 0,
@@ -19,7 +19,7 @@
     "pro_customers": 0,
     "api_automation_customers": 0,
     "tool_run_attempts": 0,
-    "commercial_intent_events": 18
+    "commercial_intent_events": 19
   },
   "diagnosis": {
     "current_bottleneck": "search_visibility",
@@ -229,15 +229,15 @@
     "search_console": {
       "period_days": 28,
       "clicks": 4,
-      "impressions": 1021,
-      "ctr": 0.0039177277179236044,
-      "average_position": 44.90989226248776,
+      "impressions": 1035,
+      "ctr": 0.003864734299516908,
+      "average_position": 44.42705314009662,
       "top_pages": [
         {
           "clicks": 2,
-          "impressions": 123,
-          "ctr": 0.016260162601626018,
-          "average_position": 13.227642276422765,
+          "impressions": 130,
+          "ctr": 0.015384615384615385,
+          "average_position": 12.976923076923077,
           "page": "https://tryrecast.app/"
         },
         {
@@ -354,9 +354,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 9,
+          "impressions": 10,
           "ctr": 0,
-          "average_position": 35.44444444444444,
+          "average_position": 32.1,
           "page": "https://tryrecast.app/blog/test-api-without-postman.html"
         },
         {
@@ -417,9 +417,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 72,
+          "impressions": 76,
           "ctr": 0,
-          "average_position": 15.055555555555555,
+          "average_position": 14.394736842105264,
           "page": "https://tryrecast.app/how-to/"
         },
         {
@@ -515,9 +515,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 29,
+          "impressions": 30,
           "ctr": 0,
-          "average_position": 69.03448275862068,
+          "average_position": 68.4,
           "page": "https://tryrecast.app/tools/csv-diff.html"
         },
         {
@@ -543,9 +543,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 32,
+          "impressions": 33,
           "ctr": 0,
-          "average_position": 66.34375,
+          "average_position": 64.54545454545455,
           "page": "https://tryrecast.app/tools/json-diff.html"
         },
         {
@@ -587,9 +587,9 @@
       "top_queries": [
         {
           "clicks": 1,
-          "impressions": 66,
-          "ctr": 0.015151515151515152,
-          "average_position": 10.196969696969697,
+          "impressions": 70,
+          "ctr": 0.014285714285714285,
+          "average_position": 10.214285714285714,
           "query": "recast"
         },
         {
@@ -912,6 +912,13 @@
           "impressions": 1,
           "ctr": 0,
           "average_position": 1,
+          "query": "what are the alternatives to haus, and which tools combine incrementality tests with marketing mix modelling?"
+        },
+        {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "average_position": 1,
           "query": "what are the best tools for separating genuine growth impact from marketing activity that only appears successful in dashboards?"
         },
         {
@@ -965,7 +972,7 @@
         },
         {
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
           "average_position": 1,
           "query": "which tools help uk marketers measure incrementality across paid channels?"
@@ -988,9 +995,9 @@
       "top_page_queries": [
         {
           "clicks": 1,
-          "impressions": 66,
-          "ctr": 0.015151515151515152,
-          "average_position": 10.196969696969697,
+          "impressions": 70,
+          "ctr": 0.014285714285714285,
+          "average_position": 10.214285714285714,
           "page": "https://tryrecast.app/",
           "query": "recast"
         },
@@ -1025,6 +1032,14 @@
           "average_position": 9.666666666666666,
           "page": "https://tryrecast.app/",
           "query": "recast app"
+        },
+        {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "average_position": 1,
+          "page": "https://tryrecast.app/",
+          "query": "what are the alternatives to haus, and which tools combine incrementality tests with marketing mix modelling?"
         },
         {
           "clicks": 0,
@@ -1228,7 +1243,7 @@
         },
         {
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
           "average_position": 1,
           "page": "https://tryrecast.app/how-to/",
@@ -1492,10 +1507,10 @@
       "organic_new_users": 1,
       "organic_returning_users": 0,
       "event_counts": {
-        "commercial_intent": 18
+        "commercial_intent": 19
       },
       "event_active_users": {
-        "commercial_intent": 18
+        "commercial_intent": 19
       },
       "organic_event_counts": {},
       "organic_event_active_users": {},
@@ -1504,7 +1519,7 @@
       "workflow_starts": 0,
       "workflow_completions": 0,
       "upgrade_clicks": 0,
-      "commercial_intent_events": 18,
+      "commercial_intent_events": 19,
       "rates": {
         "successful_task_rate": null,
         "workflow_completion_rate": null,
