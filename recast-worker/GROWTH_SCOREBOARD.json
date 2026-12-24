@@ -3,13 +3,13 @@
     "north_star": "monthly_recurring_revenue_gbp",
     "target": 1000,
     "current": 0,
-    "evidence_date": "2026-12-23",
+    "evidence_date": "2026-12-24",
     "revenue_definition": "Genuine recurring revenue only: current subscription plus paid succeeded latest invoice charge, excluding fully refunded and inactive/cancelled subscriptions."
   },
   "funnel": {
-    "search_impressions": 1035,
-    "organic_clicks": 4,
-    "organic_ctr": 0.003864734299516908,
+    "search_impressions": 1047,
+    "organic_clicks": 5,
+    "organic_ctr": 0.004775549188156638,
     "indexed_target_pages": null,
     "successful_tool_uses": 0,
     "workflow_starts": 0,
@@ -19,7 +19,7 @@
     "pro_customers": 0,
     "api_automation_customers": 0,
     "tool_run_attempts": 0,
-    "commercial_intent_events": 19
+    "commercial_intent_events": 21
   },
   "diagnosis": {
     "current_bottleneck": "search_visibility",
@@ -199,7 +199,7 @@
     "Workflow completion rate awaits a workflow_start denominator.",
     "Activation/deeper-product/commercial-intent user rates await post-instrumentation activated organic users."
   ],
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "measurement_rules": {
     "unknown_values": "Keep unavailable measurements as null; never estimate them as facts.",
     "follow_up_windows_days": [
@@ -228,37 +228,37 @@
   "sources": {
     "search_console": {
       "period_days": 28,
-      "clicks": 4,
-      "impressions": 1035,
-      "ctr": 0.003864734299516908,
-      "average_position": 44.42705314009662,
+      "clicks": 5,
+      "impressions": 1047,
+      "ctr": 0.004775549188156638,
+      "average_position": 43.563514804202484,
       "top_pages": [
         {
-          "clicks": 2,
-          "impressions": 130,
-          "ctr": 0.015384615384615385,
-          "average_position": 12.976923076923077,
+          "clicks": 3,
+          "impressions": 139,
+          "ctr": 0.02158273381294964,
+          "average_position": 12.503597122302159,
           "page": "https://tryrecast.app/"
         },
         {
           "clicks": 1,
-          "impressions": 35,
-          "ctr": 0.02857142857142857,
-          "average_position": 11.428571428571429,
+          "impressions": 33,
+          "ctr": 0.030303030303030304,
+          "average_position": 11.575757575757576,
           "page": "https://tryrecast.app/demo/"
         },
         {
           "clicks": 1,
-          "impressions": 10,
-          "ctr": 0.1,
-          "average_position": 7.3,
+          "impressions": 11,
+          "ctr": 0.09090909090909091,
+          "average_position": 6.7272727272727275,
           "page": "https://tryrecast.app/tools/convert-postman-response-to-csv.html"
         },
         {
           "clicks": 0,
-          "impressions": 13,
+          "impressions": 14,
           "ctr": 0,
-          "average_position": 27.76923076923077,
+          "average_position": 25.857142857142858,
           "page": "https://tryrecast.app/api/"
         },
         {
@@ -305,9 +305,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 7,
+          "impressions": 9,
           "ctr": 0,
-          "average_position": 26.857142857142858,
+          "average_position": 26,
           "page": "https://tryrecast.app/blog/"
         },
         {
@@ -354,9 +354,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 10,
+          "impressions": 12,
           "ctr": 0,
-          "average_position": 32.1,
+          "average_position": 27.583333333333332,
           "page": "https://tryrecast.app/blog/test-api-without-postman.html"
         },
         {
@@ -368,23 +368,16 @@
         },
         {
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 2,
           "ctr": 0,
-          "average_position": 64.4,
-          "page": "https://tryrecast.app/blog/what-is-json-schema.html"
-        },
-        {
-          "clicks": 0,
-          "impressions": 3,
-          "ctr": 0,
-          "average_position": 67.66666666666667,
+          "average_position": 59,
           "page": "https://tryrecast.app/blog/what-is-jsonpath.html"
         },
         {
           "clicks": 0,
-          "impressions": 9,
+          "impressions": 6,
           "ctr": 0,
-          "average_position": 10.222222222222221,
+          "average_position": 11.166666666666666,
           "page": "https://tryrecast.app/blog/whats-new-in-recast.html"
         },
         {
@@ -417,9 +410,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 76,
+          "impressions": 82,
           "ctr": 0,
-          "average_position": 14.394736842105264,
+          "average_position": 13.560975609756097,
           "page": "https://tryrecast.app/how-to/"
         },
         {
@@ -445,16 +438,16 @@
         },
         {
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 4,
           "ctr": 0,
-          "average_position": 1,
+          "average_position": 2.5,
           "page": "https://tryrecast.app/how-to/index.html"
         },
         {
           "clicks": 0,
-          "impressions": 27,
+          "impressions": 29,
           "ctr": 0,
-          "average_position": 7.666666666666667,
+          "average_position": 7.586206896551724,
           "page": "https://tryrecast.app/how-to/transform.html"
         },
         {
@@ -543,9 +536,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 33,
+          "impressions": 32,
           "ctr": 0,
-          "average_position": 64.54545454545455,
+          "average_position": 65.5,
           "page": "https://tryrecast.app/tools/json-diff.html"
         },
         {
@@ -582,14 +575,21 @@
           "ctr": 0,
           "average_position": 99,
           "page": "https://tryrecast.app/tools/json-to-sql.html"
+        },
+        {
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "average_position": 65.71428571428571,
+          "page": "https://tryrecast.app/tools/json-to-swift.html"
         }
       ],
       "top_queries": [
         {
           "clicks": 1,
-          "impressions": 70,
-          "ctr": 0.014285714285714285,
-          "average_position": 10.214285714285714,
+          "impressions": 73,
+          "ctr": 0.0136986301369863,
+          "average_position": 10.123287671232877,
           "query": "recast"
         },
         {
@@ -720,27 +720,6 @@
         },
         {
           "clicks": 0,
-          "impressions": 2,
-          "ctr": 0,
-          "average_position": 67,
-          "query": "json schema"
-        },
-        {
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "average_position": 74,
-          "query": "json schema example"
-        },
-        {
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "average_position": 55,
-          "query": "json schema pattern"
-        },
-        {
-          "clicks": 0,
           "impressions": 11,
           "ctr": 0,
           "average_position": 71.72727272727273,
@@ -785,13 +764,6 @@
           "clicks": 0,
           "impressions": 1,
           "ctr": 0,
-          "average_position": 85,
-          "query": "jsonpath"
-        },
-        {
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
           "average_position": 27,
           "query": "online compare json"
         },
@@ -818,7 +790,7 @@
         },
         {
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
           "average_position": 1,
           "query": "paramark vs recast for marketing mix modeling and reporting"
@@ -853,10 +825,17 @@
         },
         {
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 5,
           "ctr": 0,
-          "average_position": 9.666666666666666,
+          "average_position": 7.2,
           "query": "recast app"
+        },
+        {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "average_position": 9,
+          "query": "recast's"
         },
         {
           "clicks": 0,
@@ -876,8 +855,22 @@
           "clicks": 0,
           "impressions": 1,
           "ctr": 0,
-          "average_position": 59,
-          "query": "understanding json schema"
+          "average_position": 9,
+          "query": "transform cast online"
+        },
+        {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "average_position": 4,
+          "query": "transform catch online"
+        },
+        {
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "average_position": 23,
+          "query": "trycast"
         },
         {
           "clicks": 0,
@@ -913,6 +906,13 @@
           "ctr": 0,
           "average_position": 1,
           "query": "what are the alternatives to haus, and which tools combine incrementality tests with marketing mix modelling?"
+        },
+        {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "average_position": 2,
+          "query": "what are the best marketing incrementality testing platforms?"
         },
         {
           "clicks": 0,
@@ -995,9 +995,9 @@
       "top_page_queries": [
         {
           "clicks": 1,
-          "impressions": 70,
-          "ctr": 0.014285714285714285,
-          "average_position": 10.214285714285714,
+          "impressions": 73,
+          "ctr": 0.0136986301369863,
+          "average_position": 10.123287671232877,
           "page": "https://tryrecast.app/",
           "query": "recast"
         },
@@ -1027,9 +1027,9 @@
         },
         {
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 5,
           "ctr": 0,
-          "average_position": 9.666666666666666,
+          "average_position": 7.2,
           "page": "https://tryrecast.app/",
           "query": "recast app"
         },
@@ -1067,6 +1067,14 @@
         },
         {
           "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "average_position": 23,
+          "page": "https://tryrecast.app/blog/",
+          "query": "trycast"
+        },
+        {
+          "clicks": 0,
           "impressions": 3,
           "ctr": 0,
           "average_position": 8,
@@ -1080,46 +1088,6 @@
           "average_position": 78,
           "page": "https://tryrecast.app/blog/test-api-without-postman.html",
           "query": "check api responses without writing code"
-        },
-        {
-          "clicks": 0,
-          "impressions": 2,
-          "ctr": 0,
-          "average_position": 67,
-          "page": "https://tryrecast.app/blog/what-is-json-schema.html",
-          "query": "json schema"
-        },
-        {
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "average_position": 74,
-          "page": "https://tryrecast.app/blog/what-is-json-schema.html",
-          "query": "json schema example"
-        },
-        {
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "average_position": 55,
-          "page": "https://tryrecast.app/blog/what-is-json-schema.html",
-          "query": "json schema pattern"
-        },
-        {
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "average_position": 59,
-          "page": "https://tryrecast.app/blog/what-is-json-schema.html",
-          "query": "understanding json schema"
-        },
-        {
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "average_position": 85,
-          "page": "https://tryrecast.app/blog/what-is-jsonpath.html",
-          "query": "jsonpath"
         },
         {
           "clicks": 0,
@@ -1147,7 +1115,7 @@
         },
         {
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
           "average_position": 1,
           "page": "https://tryrecast.app/how-to/",
@@ -1160,6 +1128,14 @@
           "average_position": 5,
           "page": "https://tryrecast.app/how-to/",
           "query": "pharma budget allocation platforms"
+        },
+        {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "average_position": 9,
+          "page": "https://tryrecast.app/how-to/",
+          "query": "recast's"
         },
         {
           "clicks": 0,
@@ -1176,6 +1152,14 @@
           "average_position": 6,
           "page": "https://tryrecast.app/how-to/",
           "query": "we're doing quarterly budget planning and need a tool that forecasts which channels will give us the best return on marketing investment. what analytics platforms work best for pharmaceutical companies?"
+        },
+        {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "average_position": 2,
+          "page": "https://tryrecast.app/how-to/",
+          "query": "what are the best marketing incrementality testing platforms?"
         },
         {
           "clicks": 0,
@@ -1272,6 +1256,22 @@
           "average_position": 41,
           "page": "https://tryrecast.app/how-to/api-workbench.html",
           "query": "recast api"
+        },
+        {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "average_position": 9,
+          "page": "https://tryrecast.app/how-to/transform.html",
+          "query": "transform cast online"
+        },
+        {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "average_position": 4,
+          "page": "https://tryrecast.app/how-to/transform.html",
+          "query": "transform catch online"
         },
         {
           "clicks": 0,
@@ -1498,7 +1498,7 @@
           "query": "recast api"
         }
       ],
-      "evidence_date": "2026-12-23"
+      "evidence_date": "2026-12-24"
     },
     "ga4": {
       "period_days": 28,
@@ -1507,10 +1507,10 @@
       "organic_new_users": 1,
       "organic_returning_users": 0,
       "event_counts": {
-        "commercial_intent": 19
+        "commercial_intent": 21
       },
       "event_active_users": {
-        "commercial_intent": 19
+        "commercial_intent": 21
       },
       "organic_event_counts": {},
       "organic_event_active_users": {},
@@ -1519,7 +1519,7 @@
       "workflow_starts": 0,
       "workflow_completions": 0,
       "upgrade_clicks": 0,
-      "commercial_intent_events": 19,
+      "commercial_intent_events": 21,
       "rates": {
         "successful_task_rate": null,
         "workflow_completion_rate": null,
@@ -1536,7 +1536,7 @@
         "commercial_intent_rate": "organic users with commercial_intent / organic users with successful_tool_use",
         "returning_user_rate": "organic returning active users / organic active users"
       },
-      "evidence_date": "2026-12-23"
+      "evidence_date": "2026-12-24"
     },
     "stripe": {
       "active_subscription_customers": 0,
@@ -1544,7 +1544,7 @@
       "plan_counts": {},
       "excluded_non_genuine_subscriptions": 9,
       "measurement_rule": "Counts only active/trialing subscriptions backed by a paid, succeeded latest invoice charge that has not been fully refunded.",
-      "evidence_date": "2026-12-23"
+      "evidence_date": "2026-12-24"
     }
   },
   "refresh_warnings": [],
