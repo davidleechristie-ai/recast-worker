@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T10:28:04Z",
+  "fetchedAt": "2026-12-28T11:28:08Z",
   "metrics": {
     "genuineAnalyses": 6,
     "shareOpens": 0,
@@ -15,7 +15,7 @@
     "note": "Cumulative Cloudflare-side counters from measurementStartedAt; QA/demo/test events are excluded. Extended funnel counters use their own same-epoch denominator from extendedMeasurementStartedAt."
   },
   "growthReport": {
-    "generatedAt": "2026-12-28T10:28:04.957Z",
+    "generatedAt": "2026-12-28T11:28:08.251Z",
     "measurementStartedAt": "2026-09-11T18:33:07.244Z",
     "extendedMeasurementStartedAt": "2026-09-11T20:34:24.536Z",
     "durable": true,
@@ -49,7 +49,7 @@
       "analysisReady": 0,
       "analysisAutoStarts": 0,
       "analysisErrors": 0,
-      "resultVisible": 164,
+      "resultVisible": 165,
       "installerAlternativeInterest": 0
     },
     "rates": {
@@ -100,7 +100,7 @@
         "analysisReady": 0,
         "analysisAutoStarts": 0,
         "analysisErrors": 0,
-        "resultVisible": 141,
+        "resultVisible": 142,
         "installerAlternativeInterest": 0,
         "source": "direct",
         "landingToCta": 34,
@@ -842,7 +842,7 @@
         "analysisReady": 0,
         "analysisAutoStarts": 0,
         "analysisErrors": 0,
-        "resultVisible": 160,
+        "resultVisible": 161,
         "installerAlternativeInterest": 0,
         "technology": "heat_pump"
       },
